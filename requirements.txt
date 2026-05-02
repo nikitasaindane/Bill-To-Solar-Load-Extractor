@@ -1,0 +1,9 @@
+openpyxl
+pypdf
+PyMuPDF
+pytesseract
+Pillow
+numpy
+starlette
+uvicorn
+python-multipart

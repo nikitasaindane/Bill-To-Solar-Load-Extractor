@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Solar Load Extractor</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <p class="eyebrow">Energybae AI Task</p>
+        <h1>Bill to solar workbook in one pass.</h1>
+        <p class="lede">
+          Upload an MSEDCL bill, extract the customer fields, and export a filled
+          Excel file without touching the solar formulas.
+        </p>
+      </section>
+
+      <section class="panel form-panel">
+        <label for="billFile">Electricity bill</label>
+        <input id="billFile" type="file" accept=".pdf,.png,.jpg,.jpeg,.webp" />
+        <div class="action-row">
+          <button id="processBtn">Process Bill</button>
+        </div>
+        <p class="hint">
+          Browse and select the bill from the UI. The backend always uses the common Excel template.
+        </p>
+      </section>
+
+      <section class="grid">
+        <article class="panel">
+          <h2>Classifier</h2>
+          <div id="classifier" class="result-card empty">No result yet.</div>
+        </article>
+        <article class="panel">
+          <h2>Extracted Fields</h2>
+          <pre id="fields" class="json-view">No result yet.</pre>
+        </article>
+      </section>
+
+      <section class="panel output-panel">
+        <h2>Workbook Output</h2>
+        <div id="output" class="result-card empty">No file generated yet.</div>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
